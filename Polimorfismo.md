@@ -4,12 +4,12 @@ O polimorfismo é muito importante para a manutenção e clareza de código. Ela
 
 Por exemplo, consideremos as classes:
 ``class Funcionario {
-  protected String nome;
-  protected String cpf;
-  protected double salario;
+      protected String nome;
+      protected String cpf;
+      protected double salario;
   
   public double getBonificacao() {
-    return this.salario * 0.10;
+      return this.salario * 0.10;
   }
   // métodos
 }``
@@ -17,11 +17,11 @@ Por exemplo, consideremos as classes:
 e
 
 ``class Gerente extends Funcionario {
-  int senha;
-  int numeroDeFuncionariosGerenciados;
+      int senha;
+      int numeroDeFuncionariosGerenciados;
 
   public double getBonificacao() {
-    return this.salario * 0.15;
+      return this.salario * 0.15;
   }
 }``
 
@@ -30,14 +30,14 @@ e
 Agora consideremos uma classe que faz o registro das bonificações dos funcionários:
 
 ``class ControleDeBonificacoes {
-  private double totalDeBonificacoes = 0;
+      private double totalDeBonificacoes = 0;
 
   public void registra(Funcionario funcionario) {
-    this.totalDeBonificacoes += funcionario.getBonificacao();
+      this.totalDeBonificacoes += funcionario.getBonificacao();
   }
 
   public double getTotalDeBonificacoes() {
-    return this.totalDeBonificacoes;
+      return this.totalDeBonificacoes;
   }
 }``
 
